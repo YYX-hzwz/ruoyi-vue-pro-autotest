@@ -56,8 +56,8 @@ python -m pytest -q
 ```
 framework/        测试客户端、配置、断言
 tests/            自动化用例
-docs/             测试方案、用例、缺陷、报告、面试问答
-reports/          pytest-html 报告（gitignore）
+docs/             测试方案、用例、缺陷、报告
+reports/          pytest-html 报告
 conftest.py       登录、用户创建等 fixture
 ```
 
@@ -66,9 +66,3 @@ conftest.py       登录、用户创建等 fixture
 - **BUG-001**：并发创建同名用户时，唯一性校验失效，出现重复账号与 500。
 - **BUG-002**：并发创建同 code 角色时，出现重复角色 code 与 500。
 - **BUG-003**：删除租户后，租户管理员在缓存有效期内仍可登录。
-
-## 下一步
-
-- 接入 Allure、JMeter、Jenkins。
-- 启用 bpm/pay/mall 模块，补工作流、支付回调、订单/库存/优惠券。
-- 第二个项目：`macrozheng/mall`（电商业务 + Redis/MQ/ES/Mongo）。
